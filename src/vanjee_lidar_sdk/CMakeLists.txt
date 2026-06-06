@@ -15,7 +15,7 @@ set(POINT_TYPE XYZIRT)
 #=======================================
 # Compile setup (ORIGINAL, CATKIN, COLCON)
 #=======================================
-set(COMPILE_METHOD CATKIN)
+set(COMPILE_METHOD COLCON)
 
 option(DISABLE_PCAP_PARSE                             "Disable PCAP file parse"                                                 ON )
 option(ENABLE_PCL_POINTCLOUD                          "Enable PCL Point Cloud"                                                  OFF)
