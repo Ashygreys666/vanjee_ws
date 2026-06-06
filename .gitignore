@@ -9,3 +9,4 @@ log/
 *.pcd
 *.pyc
 __pycache__/
+.catkin_workspace
